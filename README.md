@@ -28,5 +28,5 @@
 * Personal development, lifelong learning, and improving communication skills.
 
 # Contact Info
-* [Web Page](cherrynu.github.io)
+* [Web Page](Cherry.github.io)
   
